@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="商店街の小さな自家焙煎所、珈琲焙煎所 かもめ。焙煎したてのコーヒー豆を月に二度お届けする定期便です。">
+  <title>珈琲焙煎所 かもめ｜焙煎したてを、月に二度お届け</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="珈琲焙煎所 かもめ トップへ">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 25c3-8 9-14 17-16 3 4 8 5 12 4-1 8-7 15-15 16-5 1-10-1-14-4Z"/><path d="M9 27c6-5 13-9 22-12"/></svg>
+        <span><span class="brand-name">珈琲焙煎所 かもめ</span><span class="brand-sub">商店街の小さな自家焙煎所</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="#about">かもめのこと</a><a href="#reasons">選ばれる理由</a><a href="#plans">定期便のご案内</a><a href="#faq">よくある質問</a>
+        <a class="nav-contact" href="#contact">お問い合わせ <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> 商店街の小さな自家焙煎所から</p>
+          <h1 id="hero-title"><span class="nw">焙煎したての香りを、</span><br><span class="nw">月に二度、玄関まで。</span></h1>
+          <p class="hero-lead">朝の一杯が、少し楽しみになるように。<br>かもめが選んで焙煎したコーヒー豆を、<br class="sp-only">月に二度お届けします。</p>
+          <a class="button button-primary" href="#plans">定期便を見る <span aria-hidden="true">→</span></a>
+          <p class="hero-note">ポストにお届け・送料込み　／　いつでも休止できます</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun-disc"></div><div class="steam steam-one"></div><div class="steam steam-two"></div>
+          <svg class="cup-art" viewBox="0 0 420 360">
+            <ellipse cx="210" cy="304" rx="142" ry="18" fill="#d8cabb" opacity=".48"/>
+            <path d="M91 130h212l-18 119c-4 27-27 46-54 46h-68c-27 0-50-19-54-46L91 130Z" fill="#f9f5ee" stroke="#574739" stroke-width="3"/>
+            <path d="M302 157h24c25 0 39 17 37 39-2 23-18 38-44 38h-13" fill="none" stroke="#574739" stroke-width="9" stroke-linecap="round"/>
+            <ellipse cx="197" cy="131" rx="106" ry="20" fill="#e7dfd3" stroke="#574739" stroke-width="3"/>
+            <ellipse cx="197" cy="132" rx="86" ry="12" fill="#574739"/>
+            <path d="M164 83c-13-19 11-27 2-48M206 82c-12-19 11-28 2-49M245 85c-10-17 11-24 5-41" fill="none" stroke="#85927b" stroke-width="4" stroke-linecap="round"/>
+            <path d="M124 274h145" stroke="#d1c4b4" stroke-width="2"/>
+          </svg>
+          <div class="bean bean-one"></div><div class="bean bean-two"></div><div class="bean bean-three"></div>
+          <p class="art-caption">今日の一杯を、丁寧に。</p>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>01</span><span class="hero-rule"></span><span>毎日のコーヒーを、もっと気軽に</span></div>
+    </section>
+
+    <section class="section worries" id="about" aria-labelledby="worries-title">
+      <div class="section-heading"><p class="eyebrow">こんなこと、ありませんか</p><h2 id="worries-title">コーヒーのこと、<br class="sp-only">つい後回しにしてしまう。</h2><p>毎日のことだから、ちょうどいい距離でお手伝いします。</p></div>
+      <div class="worry-grid">
+        <article class="worry-card"><span class="card-number">01</span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="11" width="32" height="29" rx="3"/><path d="M15 7v9M33 7v9M8 20h32M16 27h5M27 27h5M16 33h5"/></svg><h3>豆を買うタイミングを<br>忘れがち</h3><p>気づいたら、いつもの豆が切れている。そんな日を少なくします。</p></article>
+        <article class="worry-card"><span class="card-number">02</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 35c3-12 9-21 19-25 4 8 5 17 2 26-7 4-14 4-21-1Z"/><path d="M13 38c5-9 12-15 21-20M31 11l5-3M35 16l6-1"/></svg><h3>いつもの豆では、<br>少し物足りない</h3><p>産地や焙煎で変わる味わいを、気負わず楽しんでみませんか。</p></article>
+        <article class="worry-card"><span class="card-number">03</span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="12" width="34" height="25" rx="2"/><path d="m8 14 16 12 16-12"/></svg><h3>注文するのが、<br>ちょっと面倒</h3><p>一度お申し込みいただいたら、次からはお届けをお待ちください。</p></article>
+      </div>
+    </section>
+
+    <section class="section reasons" id="reasons" aria-labelledby="reasons-title">
+      <div class="section-heading"><p class="eyebrow">かもめの定期便</p><h2 id="reasons-title">一杯の向こうに、<br class="sp-only">小さな焙煎所の仕事。</h2></div>
+      <div class="reason-list">
+        <article class="reason-item"><span class="reason-num">01</span><div class="reason-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="30" rx="8" ry="11" transform="rotate(25 24 30)"/><path d="M21 20c4 5 4 13-1 20"/><path d="M14 12c-2-3 2-4 0-7M33 13c-2-3 2-4 0-7"/></svg></div><div><h3>ご注文を受けてから焙煎</h3><p>お届け日に合わせて少量ずつ。香りがいちばん心地よい頃に飲み始めていただけます。</p></div></article>
+        <article class="reason-item"><span class="reason-num">02</span><div class="reason-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 33c4-11 10-19 20-23 5 9 6 18 2 27-7 4-15 3-22-4Z"/><path d="M12 37c5-9 12-16 21-22"/><path d="m31 10 5-2M35 16l5-1"/></svg></div><div><h3>店主が豆を選びます</h3><p>産地や季節の様子を見ながら、その時期においしい豆を店主が選んでお届けします。</p></div></article>
+        <article class="reason-item"><span class="reason-num">03</span><div class="reason-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 9v30M14 39h20M10 15h28"/><path d="M10 15 5 27h10l-5-12ZM38 15l-5 12h10l-5-12Z"/><path d="M5 27c0 3 2 5 5 5s5-2 5-5M33 27c0 3 2 5 5 5s5-2 5-5"/><circle cx="24" cy="9" r="2"/></svg></div><div><h3>量と挽き方を選べます</h3><p>飲む量に合わせた2つのプラン。豆のままでも、お手持ちの道具に合う挽き方でも。</p></div></article>
+      </div>
+      <div class="reasons-note"><span>店主より</span><p>毎日飲むものだから、無理なく続けられて、ちゃんとおいしい。そんな便をお届けしたいと思っています。</p></div>
+    </section>
+
+    <section class="section shop-note" aria-labelledby="shop-title">
+      <div class="shop-note-inner">
+        <div><p class="eyebrow">豆選びのこと</p><h2 id="shop-title">季節ごとの味わいを、<br>いつもの一杯に。</h2></div>
+        <div class="shop-note-copy">
+          <p>産地や精製方法によって、コーヒーの味わいはさまざま。たとえばエチオピアの華やかな香り、ブラジルのやわらかな甘みなど、その時期のおすすめをご紹介します。</p>
+          <p class="shop-note-owner"><strong>店主から</strong><br>小さな焙煎所で、豆の個性に合わせて少しずつ焙煎しています。お好みを見つけるお手伝いができたらうれしいです。</p>
+          <p class="sample-note">※産地と店主の紹介は、架空の設定です。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section flow" aria-labelledby="flow-title">
+      <div class="section-heading"><p class="eyebrow">お申し込みからお届けまで</p><h2 id="flow-title">お申し込みは、<br class="sp-only">三つのステップ。</h2></div>
+      <div class="flow-grid">
+        <article class="flow-card"><span class="flow-num">STEP 1</span><div class="flow-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 12h28v28H10zM16 8h16v8H16zM17 24h14M17 30h14M17 36h9"/></svg></div><h3>プランを選ぶ</h3><p>量と挽き方を選んで、<br>お申し込みください。</p></article>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <article class="flow-card"><span class="flow-num">STEP 2</span><div class="flow-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 14h20l2 28H12l2-28Z"/><path d="M14 14l3-7h14l3 7M17 21h14"/><ellipse cx="24" cy="31" rx="4" ry="5.5"/><path d="M24 26.5c-1.5 2-1.5 6 0 9"/></svg></div><h3>焙煎して発送</h3><p>お届けに合わせて焙煎し、<br class="sp-only">ポストへお届けします。</p></article>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <article class="flow-card"><span class="flow-num">STEP 3</span><div class="flow-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 19h24v10a12 12 0 0 1-24 0V19Z"/><path d="M33 22h3a5 5 0 0 1 0 10h-4M7 43h32"/><path d="M17 13c-2-3 2-4 0-7M25 13c-2-3 2-4 0-7"/></svg></div><h3>おうちで楽しむ</h3><p>届いた豆で、<br class="pc-only">ゆっくりと一杯どうぞ。</p></article>
+      </div>
+    </section>
+
+    <section class="section plans" id="plans" aria-labelledby="plans-title">
+      <div class="section-heading"><p class="eyebrow">定期便のご案内</p><h2 id="plans-title">暮らしに合う量から、<br class="sp-only">お選びください。</h2><p>表示はすべて税込・送料込みです。定期便は毎月二回、ポストにお届けします。</p></div>
+      <div class="plan-grid">
+        <article class="plan-card"><p class="plan-label">まずは一度</p><h3>お試し便</h3><p class="plan-desc">お好みの味を見つける<br>はじめの一袋。</p><p class="plan-price"><strong>1,200</strong><span>円</span></p><p class="plan-unit">一回限り・税込送料込み ／ 100g・約10杯分</p><ul><li>季節のおすすめ豆</li><li>挽き方を選べます</li><li>お届けは一度のみ</li></ul><a class="button button-outline plan-cta" href="#contact" data-plan="お試し便">このプランで申し込む <span aria-hidden="true">→</span></a></article>
+        <article class="plan-card"><p class="plan-label">少なめをこまめに</p><h3>軽やか便</h3><p class="plan-desc">いろいろな味を、<br>少しずつ楽しみたい方に。</p><p class="plan-price"><strong>2,400</strong><span>円</span></p><p class="plan-unit">月額・税込送料込み ／ 月400g・約40杯分</p><ul><li>100g×2袋を月2回お届け</li><li>豆のまま／中細挽きを選択</li><li>いつでも休止できます</li></ul><a class="button button-outline plan-cta" href="#contact" data-plan="軽やか便">このプランで申し込む <span aria-hidden="true">→</span></a></article>
+        <article class="plan-card plan-featured"><p class="plan-label">毎日の一杯に</p><span class="recommend">おすすめ</span><h3>いつもの便</h3><p class="plan-desc">毎日のコーヒーを、<br>切らさず楽しみたい方に。</p><p class="plan-price"><strong>3,800</strong><span>円</span></p><p class="plan-unit">月額・税込送料込み ／ 月800g・約80杯分</p><ul><li>200g×2袋を月2回お届け</li><li>豆のまま／中細挽きを選択</li><li>いつでも休止できます</li></ul><a class="button button-primary plan-cta" href="#contact" data-plan="いつもの便">このプランで申し込む <span aria-hidden="true">→</span></a></article>
+      </div>
+      <p class="plan-footnote">※ お届け日は毎月前半・後半の二回です。お支払い方法や初回のお届け日は、お申し込み時にご案内します。</p>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="faq-intro"><p class="eyebrow">よくある質問</p><h2 id="faq-title">お申し込み前に、<br>気になること。</h2><p>ほかのご質問は、フォームからどうぞ。</p><a href="#contact" class="text-link">お問い合わせはこちら <span aria-hidden="true">→</span></a></div>
+      <div class="faq-list">
+        <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a1"><span>定期便はいつでも休止できますか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-a1" hidden><p>はい、いつでも休止いただけます。次回お届け予定日の前にご連絡ください。再開も同じように承ります。</p></div></article>
+        <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a2"><span>豆のままと、挽いたものを選べますか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-a2" hidden><p>お申し込み時に「豆のまま」または「中細挽き」をお選びいただけます。器具に合わせた挽き方のご相談もどうぞ。</p></div></article>
+        <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a3"><span>お届けの日時は指定できますか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-a3" hidden><p>ポストに入るサイズでお届けするため、日時指定は承っていません。毎月前半と後半に一度ずつ発送します。</p></div></article>
+        <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a4"><span>コーヒーに詳しくなくても大丈夫ですか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-a4" hidden><p>もちろんです。豆の特徴やおすすめの淹れ方を一緒にお届けします。お好みがわからない方も、まずは気軽にご相談ください。</p></div></article>
+        <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a5"><span>送料や、追加の費用はかかりますか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-a5" hidden><p>表示価格は税込・送料込みです。追加の送料はかかりません。</p></div></article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy"><p class="eyebrow">ご相談・お問い合わせ</p><h2 id="contact-title">まずは気軽に、<br>おたずねください。</h2><p>豆のことやプランのことなど、店主がお答えします。お返事まで少しお時間をいただく場合があります。</p><p class="contact-shop">珈琲焙煎所 かもめ<br><span>営業時間 10:00–17:00 ／ 水・日曜休み</span></p></div>
+      <form class="contact-form">
+        <label for="name">お名前</label><input id="name" name="name" type="text" autocomplete="name" placeholder="例）山田 花子">
+        <label for="email">メールアドレス</label><input id="email" name="email" type="email" autocomplete="email" placeholder="例）hello@example.com">
+        <label for="plan">ご希望のプラン</label><select id="plan" name="plan"><option value="">選択してください</option><option>お試し便</option><option>軽やか便</option><option>いつもの便</option></select>
+        <label for="message">メッセージ</label><textarea id="message" name="message" rows="4" placeholder="ご質問やご相談をお書きください"></textarea>
+        <button class="button button-primary form-submit" type="button">送信する <span aria-hidden="true">→</span></button>
+        <p class="form-note">※デモ用フォームのため送信できません</p><p class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="#top"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 25c3-8 9-14 17-16 3 4 8 5 12 4-1 8-7 15-15 16-5 1-10-1-14-4Z"/><path d="M9 27c6-5 13-9 22-12"/></svg><span><span class="brand-name">珈琲焙煎所 かもめ</span><span class="brand-sub">商店街の小さな自家焙煎所</span></span></a><nav class="footer-nav" aria-label="フッターナビゲーション"><a href="#about">かもめのこと</a><a href="#reasons">選ばれる理由</a><a href="#plans">定期便のご案内</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav><a class="back-top" href="#top">ページの上へ ↑</a></div><div class="footer-bottom"><span>© 珈琲焙煎所 かもめ</span><span>※本ページはポートフォリオ用の架空サンプルです</span></div></footer>
+</body>
+</html>
